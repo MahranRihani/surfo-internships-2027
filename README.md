@@ -11,10 +11,10 @@ The **SURFO team at SNCF Réseau** is offering **5 applied research internships*
 
 | Internship Topic | Description | Availability |
 |---|---|---|
-| 2D Localisation of Vibration Events Using DAS | [PDF](./Internship_2D%20Localisation%20of%20Vibration%20Events%20Using%20DAS.pdf) | 🟢 **Open** |
+| 2D Localisation of Vibration Events Using DAS | [PDF](./Internship_2D%20Localisation%20of%20Vibration%20Events%20Using%20DAS.pdf) | 🔴 **Taken** |
 | Classification of Intrusion Events Using DAS | [PDF](./Internship_Classification%20of%20Intrusion%20Events%20Using%20DAS.pdf) | 🔴 **Taken** |
 | Improving DAS Signal Quality Through Signal Processing and AI | [PDF](./Internship_Improving%20DAS%20Signal%20Quality%20Through%20SP%20and%20AI.pdf) | 🔴 **Taken** |
-| Spatiotemporal Segmentation of DAS | [PDF](./Internship_Spatiotemporal%20Segmentation%20of%20DAS.pdf) | 🟢 **Open** |
+| Spatiotemporal Segmentation of DAS | [PDF](./Internship_Spatiotemporal%20Segmentation%20of%20DAS.pdf) |🔴 **Taken** |
 | Towards a Self-Growing Training Dataset | [PDF](./Internship_Towards%20a%20Self-Growing%20Training%20Dataset.pdf) | 🟢 **Open** |
 
 
